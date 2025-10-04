@@ -1,0 +1,16 @@
+# Arquivos sensíveis
+/includes/db.php
+
+# Logs e arquivos temporários
+*.log
+*.env
+
+# IDEs
+.vscode/
+.idea/
+
+# Node / NPM (caso use JS)
+node_modules/
+
+# Imagens grandes ou geradas (opcional)
+/assets/img/*.jpg
